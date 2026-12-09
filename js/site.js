@@ -2,7 +2,7 @@
 const T = (k, fb) => (window.PS_I18N && window.PS_I18N.t(k)) || fb;
 
 // Change this one line when the Instagram handle is confirmed (without the @).
-const INSTAGRAM = 'powersense'; // PLACEHOLDER
+const INSTAGRAM = 'powersense.om';
 
 const CIRCUITS = {
   lights: {
