@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;125,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=2">
+<link rel="stylesheet" href="css/site.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -127,9 +127,9 @@
     <h2 data-i18n="how.h">How PowerSense works</h2>
     <p class="intro" data-i18n="how.intro">Five steps, from the wire in your wall to the screen in your hand.</p>
     <ol class="steps">
-      <li><span class="n">1</span><div><h3 data-i18n="how.s1h">A sensor box on each circuit</h3><p data-i18n="how.s1p">A qualified electrician installs one PowerSense box beside the distribution board for every circuit you want to watch. A clamp coil goes around the circuit's live wire, so nothing in your wiring is cut.</p></div></li>
-      <li><span class="n">2</span><div><h3 data-i18n="how.s2h">It measures six things</h3><p data-i18n="how.s2p">Voltage, current, power, energy, frequency and power factor, read about once per second inside the meter and sent every few seconds.</p></div></li>
-      <li><span class="n">3</span><div><h3 data-i18n="how.s3h">It sends readings over WiFi</h3><p data-i18n="how.s3p">Each box has its own ID and its own secret key, so the server only accepts readings from boxes it knows. Every reading also stays on a memory card inside the box as a backup.</p></div></li>
+      <li><span class="n">1</span><div><h3 data-i18n="how.s1h">A sensor box on each circuit</h3><p data-i18n="how.s1p">A qualified electrician installs one small PowerSense box for every circuit you want to watch. No rewiring of your home is needed.</p></div></li>
+      <li><span class="n">2</span><div><h3 data-i18n="how.s2h">It measures six things</h3><p data-i18n="how.s2p">Voltage, current, power, energy, frequency and power factor, measured all day, every day.</p></div></li>
+      <li><span class="n">3</span><div><h3 data-i18n="how.s3h">It sends readings over WiFi</h3><p data-i18n="how.s3p">Readings go securely to the PowerSense app, and only boxes registered to your home are accepted.</p></div></li>
       <li><span class="n">4</span><div><h3 data-i18n="how.s4h">The app checks every reading</h3><p data-i18n="how.s4p">The PowerSense app compares each reading with the safe limits for that circuit and its breaker. When a value goes outside them, it opens a fault event and keeps it open until the circuit is healthy again.</p></div></li>
       <li><span class="n">5</span><div><h3 data-i18n="how.s5h">You see it on your floor plan</h3><p data-i18n="how.s5p">The faulty circuit, its wires and every item on it light up on the drawing of your own home, on the website and on your phone.</p></div></li>
     </ol>
@@ -241,8 +241,6 @@
 <!-- DEVICE -->
 <section class="band device" id="device">
   <div class="wrap">
-    <h2 data-i18n="d.h">The PowerSense box</h2>
-    <p class="intro" data-i18n="d.intro">The prototype is a sealed plug-in test box with its own output socket, so the team can test it safely on a bench. In a real home, one box sits beside the distribution board for each circuit, installed by an electrician.</p>
     <div class="dev">
       <div class="dev-fig">
         <svg viewBox="0 0 420 330" class="box3d" role="img" aria-label="Drawing of the PowerSense sensor box with its screen, status light and cable glands">
@@ -266,27 +264,17 @@
         <div class="hl" id="hl-plug" aria-hidden="true"></div>
       </div>
       <div class="inside">
-        <h3 data-i18n="d.in">What is inside, by job</h3>
+        <h2 data-i18n="d.h">The PowerSense box</h2>
+        <p class="intro" data-i18n="d.intro">One small, sealed box for each circuit, installed by a qualified electrician. Once it is in place, you don't need to touch it.</p>
+        <h3 data-i18n="d.in">What it does for you</h3>
         <ul>
-          <li data-i18n="d.i1"><b>Energy meter with a clamp coil.</b> Measures all six values. Only the live wire passes through the coil.</li>
-          <li data-i18n="d.i2"><b>WiFi controller.</b> Reads the meter, checks limits and sends readings to the app.</li>
-          <li data-i18n="d.i3"><b>Real-time clock.</b> Every reading carries Muscat time, even after a power cut.</li>
-          <li data-i18n="d.i4"><b>Memory card.</b> Keeps a copy of every reading and event, even without internet.</li>
-          <li data-i18n="d.i5"><b>Protected power supply.</b> A fuse and surge protection on the mains side, inside a closed enclosure.</li>
-          <li data-i18n="d.i6"><b>Screen, buzzer, light and cut-off relay.</b> Shows values on the box, warns locally, and can disconnect the test load on a serious overload.</li>
+          <li data-i18n="d.i1"><b>Watches its circuit all the time.</b> Day and night, without you doing anything.</li>
+          <li data-i18n="d.i2"><b>Sends the readings to your phone.</b> Over your home WiFi, to the PowerSense app.</li>
+          <li data-i18n="d.i3"><b>Warns you on the spot.</b> A small screen, a light and a sound on the box show when something is wrong.</li>
+          <li data-i18n="d.i4"><b>Keeps working when the internet drops.</b> Nothing is lost while the WiFi is down.</li>
         </ul>
       </div>
     </div>
-
-    <h3 class="sub" data-i18n="d.sh">What the screen on the box shows</h3>
-    <p class="fine" data-i18n="d.sn">Recreated from the team's simulation of the prototype. Values are examples.</p>
-    <div class="oleds">
-      <figure class="oled ok"><div class="scr"><p>POWERSENSE  18:37</p><p>240.0 V   4.50 A</p><p>994 W   PF 0.92</p><p>50.0 Hz</p><p class="big">OK Normal</p></div><figcaption data-i18n="d.o1"><b>Normal.</b> WiFi and cloud online, logging to the card.</figcaption></figure>
-      <figure class="oled warn"><div class="scr"><p>POWERSENSE  18:37</p><p>240.0 V   9.00 A</p><p>WiFi ok  Cloud ok</p><p>SD logging</p><p class="big">! WARNING</p></div><figcaption data-i18n="d.o2"><b>Near the limit.</b> The light flashes and a warning is logged.</figcaption></figure>
-      <figure class="oled bad"><div class="scr"><p>POWERSENSE  18:38</p><p>240.0 V   0.00 A</p><p>0 W</p><p>Load: CUT (relay)</p><p class="big">!! OVERLOAD</p></div><figcaption data-i18n="d.o3"><b>Overload.</b> The relay cuts the load, the buzzer sounds, the event is sent.</figcaption></figure>
-      <figure class="oled off"><div class="scr"><p>POWERSENSE  18:38</p><p class="big">NO SUPPLY</p><p>Meter not answering</p><p>check mains</p><p></p></div><figcaption data-i18n="d.o4"><b>Supply lost.</b> The box reports that its circuit has no power.</figcaption></figure>
-    </div>
-    <p class="fine guard" data-i18n="d.guard">We explain what the box does, not how to build it. Wiring diagrams, firmware and the parts list stay with the team.</p>
   </div>
 </section>
 
@@ -307,7 +295,7 @@
       <h3 data-i18n="lim.h">Honest limits</h3>
       <ul>
         <li data-i18n="lim.l1">One box measures one circuit. A fault is located to the circuit and the items mapped to it, not to the exact socket, unless that item has its own box.</li>
-        <li data-i18n="lim.l2">Readings update about once per second as averages, so very fast events such as arcing or the spike of a short circuit are not captured.</li>
+        <li data-i18n="lim.l2">It is built for problems that last seconds or longer. Very fast events, such as arcing or the spike of a short circuit, are not captured.</li>
         <li data-i18n="lim.l3">"Likely cause" hints are estimates. Always let a qualified electrician confirm.</li>
         <li data-i18n="lim.l4">PowerSense does not replace your breakers or residual-current protection. It tells you what they cannot.</li>
         <li data-i18n="lim.l5">It is a prototype. It has not been certified and is not for sale yet.</li>
@@ -362,9 +350,9 @@
   <div class="wrap">
     <h2 data-i18n="q.h">Questions people ask</h2>
     <details><summary data-i18n="q.1q">Can I buy PowerSense today?</summary><p data-i18n="q.1a">Not yet. It is a working prototype. Follow us on Instagram or email us to hear when a pilot opens.</p></details>
-    <details><summary data-i18n="q.2q">Do I need to change my wiring?</summary><p data-i18n="q.2a">No rewiring. A clamp coil goes around the live wire of each circuit, and an electrician installs the box beside the distribution board.</p></details>
+    <details><summary data-i18n="q.2q">Do I need to change my wiring?</summary><p data-i18n="q.2a">No rewiring. A qualified electrician installs the box next to your distribution board.</p></details>
     <details><summary data-i18n="q.3q">Is it safe?</summary><p data-i18n="q.3a">The box works next to 220-240 V mains, so only a qualified electrician should install it. The box is closed, fused and surge-protected. During development, faults are simulated in software; the team never creates real short circuits.</p></details>
-    <details><summary data-i18n="q.4q">What happens if the WiFi goes down?</summary><p data-i18n="q.4a">The box keeps measuring and saves every reading to its memory card with the time. The app marks the sensor as offline until it reports again.</p></details>
+    <details><summary data-i18n="q.4q">What happens if the WiFi goes down?</summary><p data-i18n="q.4a">The box keeps measuring and keeps its readings safe until the connection is back. The app marks the sensor as offline until it reports again.</p></details>
     <details><summary data-i18n="q.5q">Who can see my data?</summary><p data-i18n="q.5a">Only people you invite to your home in the app. Each sensor has its own secret key. We follow Oman's Personal Data Protection Law and will get legal advice before any customer data is stored outside Oman.</p></details>
     <details><summary data-i18n="q.6q">Does it find the exact socket?</summary><p data-i18n="q.6a">It finds the circuit and lists every item mapped to it on your plan. To pin one appliance down, give it its own box.</p></details>
   </div>
@@ -376,6 +364,8 @@
     <h2 data-i18n="c.h">Talk to the PowerSense team</h2>
     <p class="intro" data-i18n="c.p">Questions, testing a box in your home later, or working with us: write to us.</p>
     <div class="links">
+      <a class="big-link" href="tel:+96877273734"><span class="lbl" data-i18n="c.phone">Call us</span><span class="val">+968 7727 3734</span></a>
+      <a class="big-link" href="https://wa.me/96877273734" target="_blank" rel="noopener"><span class="lbl">WhatsApp</span><span class="val">+968 7727 3734</span></a>
       <a class="big-link" href="mailto:pwrsense7@gmail.com"><span class="lbl" data-i18n="c.email">Email</span><span class="val">pwrsense7@gmail.com</span></a>
       <a class="big-link" id="ig" href="https://www.instagram.com/powersense.om/" target="_blank" rel="noopener"><span class="lbl">Instagram</span><span class="val" id="ig-handle">@powersense.om</span></a>
     </div>
@@ -392,7 +382,7 @@
   </div>
 </footer>
 
-<script src="js/i18n.js?v=2"></script>
-<script type="module" src="js/site.js?v=2"></script>
+<script src="js/i18n.js?v=3"></script>
+<script type="module" src="js/site.js?v=3"></script>
 </body>
 </html>
